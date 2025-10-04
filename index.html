@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://pyscript.net/releases/2024.1.1/core.css">  
+    <script type="module" src="https://pyscript.net/releases/2024.1.1/core.js"></script>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <title>Sweet Haven Bakery</title>
+    <style>
+      #restaurant {
+        background-image:linear-gradient(#fce4ec,#f8d7e0);
+        font-weight: 500;
+        border: 2px solid #d95c7d;
+        border-radius: 15px;
+      } 
+      #menu{
+        background-image:linear-gradient(#fce4ec,#f8d7e0);
+        
+      }
+      #body{
+        font-family: 'Courier New', Courier, monospace;
+        background-color:#fff0f3;
+        color: #d95c7d;
+      }
+
+      .card {
+        background-color: #fce4ec;
+        border: 2px solid #d95c7d;
+        border-radius: 15px; 
+      }
+      .container{
+        background-color: transparent;
+        text-align: left;
+      }
+      #hours {
+        background-image:linear-gradient(#fce4ec,#f8d7e0);
+      }
+      #dinein {
+        background-image:linear-gradient(#fce4ec,#f8d7e0);
+      }
+    </style>
+
+    <style>
+.navbar {
+    background: linear-gradient(135deg, #fce4ec, #f8d7e0);
+}
+
+.brand-logo {
+    width: 50px;
+    height: 50px;
+}
+
+.navbar .nav-link {
+    color: #d95c7d;
+    font-weight: 500;
+}
+
+.navbar .nav-link:hover {
+    color: #b13b5a;
+}
+
+#search-input {
+    border-radius: 8px;
+    border: 1px solid #d95c7d;
+}
+
+#search-btn {
+    background-color: #d95c7d;
+    color: #fff;
+    border-radius: 8px;
+    border: none;
+}
+
+#search-btn:hover {
+    background-color: #b13b5a;
+}
+</style>
+</head>
+<body class="text-center p-3 rounded" id="body">
+    <nav class="navbar navbar-expand-md fixed-top">
+    <div class="container-fluid">
+        <!-- Brand/Logo -->
+        <a class="navbar-brand" href="index.html">
+            <img src="https://i.pinimg.com/736x/3b/cb/59/3bcb5972c709b885552f3ab2c114b146.jpg" class="brand-logo">
+        </a>
+
+        <!-- Navbar toggle button for mobile -->
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarContent">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarContent">
+            <ul class="navbar-nav me-auto">
+                <li class="nav-item">
+                    <a class="nav-link" href="index.html">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="page1.html">Order</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="page2.html">Help</a>
+                </li>
+            </ul>
+            <!-- Search bar -->
+            <form class="d-flex">
+                <input class="form-control me-2" type="text" placeholder="search..." id="search-input">
+                <button class="btn" type="button" id="search-btn">Search</button>
+            </form>
+        </div>
+    </div>
+</nav>
+
+    <br><br><br>
+
+    <div class="p-3 rounded" id ="restaurant">
+        <br>
+        <h5>🍰</h5>
+        <h1 id="restaurantname"></h1>
+        <p id="ownerName"></p>
+        <p id="yearFounded"></p>
+    </div>
+    
+    <div class="card mt-4">
+        <div class="card-header" id="menu">Menu</div>
+        <div class="container">
+            <div class="row">
+                <div class="col-md-7">
+                    <h5> Menu List</h5>
+                    <p>Cookies (3pcs)</p>
+                    <p>Cheesecake (1slice)</p>
+                    <p>Leche Flan</p>
+                    <p>Ensaymada</p>
+                    <p>Vanilla Cupcake</p>
+                </div>
+                <div class="col-md-5">
+                    <h5>Prices</h5>
+                    <p id="cookies"></p>
+                    <p id="cheesecake"></p>
+                    <p id="lecheflan"></p>
+                    <p id="ensaymada"></p>
+                    <p id="cupcake"></p>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <br>
+    <div class="card-header p-3 rounded" id="hours">Opening Hours
+        <br>
+        <p>🕚</p>
+        <p id="hours"></p>
+    </div>
+
+    <br>
+    <div class="card-header p-3 rounded" id="dinein">
+        <p>*Dine in and order*</p>
+    </div>
+
+    <script type="py" src="index.py"></script>
+</body>
+</html>
